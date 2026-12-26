@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "Python_Debug",
+      "type": "python",
+      "request": "launch",
+      "module": "functions_framework",
+      "args": [
+        "--target=main",
+        "--signature-type=cloudevent",
+        "--debug",
+        "--port",
+        "8081"
+      ],
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/dev.env"
+    }
+  ]
+}

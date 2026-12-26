@@ -1,0 +1,14 @@
+{
+  "message": {
+    "attributes": {
+      "dataset": "orders",
+      "project_id": "my-gcp-project",
+      "gcs_bucket": "my-data-lake-bucket",
+      "gcs_main_folder": "silver_data",
+      "schema_type": "data_facts",
+      "partition_cols": "created_at"
+    },
+    "messageId": "1234567890",
+    "publishTime": "2026-01-01T12:00:00.000Z"
+  }
+}
